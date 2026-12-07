@@ -1,0 +1,20 @@
+{
+  "name": "fabio",
+  "package": "fabio",
+  "version": "1.0.0",
+  "title": "مكتبة fabio — مكتبة fabio للغة APL للغة APL",
+  "description": "مكتبة fabio للغة APL. كلمات عربية للغة APL تلف حزمة fabio.",
+  "entry": "fabio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fabio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fabio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fabio"
+}
