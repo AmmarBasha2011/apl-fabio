@@ -3,7 +3,7 @@
  "package": "fabio",
  "version": "1.0.0",
  "title": "مكتبة fabio للغة APL",
- "description": "مكتبة fabio للغة APL. كلمات عربية للغة APL تلف حزمة fabio.",
+ "description": "قراءة صور كواشف الأشعة السينية ثنائية الأبعاد بأسماء عربية: صيغة GE والتنقّل بينها.",
  "entry": "fabio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
